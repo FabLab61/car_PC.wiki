@@ -63,7 +63,7 @@ and press `Y` for the question  `Do you want to continue [Y/n]?`
 
 ###The microphone checking
 
-Connecte web-camera to Raspberry Pi. Check up the presence of the camera in the list of usb devices:
+Connect web-camera to Raspberry Pi. Check up the presence of the camera in the list of usb devices:
 
 ```
 $ lsusb
