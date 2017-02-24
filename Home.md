@@ -32,13 +32,15 @@ network={
 Push the buttons `Ctrl-X` on clip board and don’t forget to save the changes (press `Y`, then `Enter`).
 
 For the changes in force may reload:
+```
 sudo reboot
+```
 
 and then watch how the connection success:
 
+```
 $ ifconfig  wlan0
  
- ...
  wlan0     Link encap:Ethernet  HWaddr 7c:dd:90:04:2f:bc
           inet addr:192.168.0.14  Bcast:192.168.0.255  Mask:255.255.255.0
           UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
@@ -46,6 +48,7 @@ $ ifconfig  wlan0
           TX packets:4 errors:0 dropped:0 overruns:0 carrier:0
           collisions:0 txqueuelen:1000
           RX bytes:1866 (1.8 KiB)  TX bytes:1004 (1004.0 B)
+```
 
 
 
