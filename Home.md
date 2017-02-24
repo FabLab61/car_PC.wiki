@@ -3,7 +3,7 @@
 ###We have: 
 - Raspberry Pi 3 model 2 
 - Tach screen
-- USB-microphone
+- USB web-camera **Logitech HD WebCam C270** whith microphone 
 - GSM
 - Micro SD card holder
 - Power adapter
