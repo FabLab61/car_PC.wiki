@@ -41,7 +41,7 @@ and then watch how the connection success:
 ```
 $ ifconfig  wlan0
  
- wlan0     Link encap:Ethernet  HWaddr 7c:dd:90:04:2f:bc
+ wlan0    Link encap:Ethernet  HWaddr 7c:dd:90:04:2f:bc
           inet addr:192.168.0.14  Bcast:192.168.0.255  Mask:255.255.255.0
           UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
           RX packets:9 errors:0 dropped:0 overruns:0 frame:0
@@ -61,5 +61,28 @@ Then for packages upgrading input:
 
 and press `Y` for the question  `Do you want to continue [Y/n]?`
 
+###The microphone checking
 
+Connected web-camera to Raspberry Pi. Checking the presence of the camera in the list of usb devices:
 
+```
+$ lsusb
+
+Bus 001 Device 005: ID 046d:c52e Logitech, Inc.
+Bus 001 Device 004: ID 046d:c52e Logitech, Inc. Webcam C720  //Our web-cam!
+ ```
+
+Checking that the webcam microphone is decided as an audio device:
+
+```
+$cat /proc/asound/cards
+ 0 [ALSA    ]: BRCM bcm2835 ALSbcm2835 ALSA - bcm2835
+               bcm2835 ALSA
+
+ 1 [Headset ]: USB-audio - Logitech USB Headset
+               Logitech Logitech USB Hedset at usb-bcm2708_ucb-1.2.2, full speed
+
+$cat /proc/asound/modules
+ 0 snd_bcm2835
+ 1 snd_usb_audio
+```
