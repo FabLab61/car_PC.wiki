@@ -17,11 +17,12 @@ We used image [RASPBIAN JESSIE WITH PIXEL](https://www.raspberrypi.org/downloads
 
 ###Plugging Raspberry Pi to Wi-fi access point
 
-```sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+```sudo nano /etc/wpa_supplicant/wpa_supplicant.conf```
 
 Adding lines
 
-```network={
+```
+network={
         ssid="YourSSID"
         psk="password"
         key_mgmt=WPA-PSK
