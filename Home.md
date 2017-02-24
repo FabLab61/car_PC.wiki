@@ -50,7 +50,7 @@ $ ifconfig  wlan0
           RX bytes:1866 (1.8 KiB)  TX bytes:1004 (1004.0 B)
 ```
 
-##Updateing Raspberry Pi
+###Updating Raspberry Pi
 In the beginning you must ensure you use the latest program versions. This problem is solving in two steps. First you need to update available programs list, stored locally on Raspberry Pi. This step you should make before any updates. Input the command:
 
 ```sudo apt-get update```
