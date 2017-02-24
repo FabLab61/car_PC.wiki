@@ -68,14 +68,15 @@ Connected web-camera to Raspberry Pi. Checking the presence of the camera in the
 ```
 $ lsusb
 
-Bus 001 Device 005: ID 046d:c52e Logitech, Inc.
-Bus 001 Device 004: ID 046d:c52e Logitech, Inc. Webcam C720  //Our web-cam!
- ```
+ Bus 001 Device 005: ID 046d:c52e Logitech, Inc.
+ Bus 001 Device 004: ID 046d:c52e Logitech, Inc. Webcam C720  //Our web-cam!
+```
 
 Checking that the webcam microphone is decided as an audio device:
 
 ```
 $cat /proc/asound/cards
+
  0 [ALSA    ]: BRCM bcm2835 ALSbcm2835 ALSA - bcm2835
                bcm2835 ALSA
 
@@ -83,6 +84,7 @@ $cat /proc/asound/cards
                Logitech Logitech USB Hedset at usb-bcm2708_ucb-1.2.2, full speed
 
 $cat /proc/asound/modules
+
  0 snd_bcm2835
  1 snd_usb_audio
 ```
