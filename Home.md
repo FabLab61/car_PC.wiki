@@ -63,7 +63,7 @@ and press `Y` for the question  `Do you want to continue [Y/n]?`
 
 ###The microphone checking
 
-Connected web-camera to Raspberry Pi. Checking the presence of the camera in the list of usb devices:
+Connecte web-camera to Raspberry Pi. Check up the presence of the camera in the list of usb devices:
 
 ```
 $ lsusb
@@ -72,7 +72,7 @@ $ lsusb
  Bus 001 Device 004: ID 046d:c52e Logitech, Inc. Webcam C720  //Our web-cam!
 ```
 
-Checking that the webcam microphone is decided as an audio device:
+Check that the webcam microphone is decided as an audio device:
 
 ```
 $cat /proc/asound/cards
