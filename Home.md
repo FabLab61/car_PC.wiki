@@ -147,6 +147,6 @@ To check whether the application is working or not open up the terminal and type
 
 ```
 sudo voicecommand
-``` 
+```
 
 After entering the command say ***hello*** to your microphone. If its working fine, text ***hello*** will be printed on the terminal.
