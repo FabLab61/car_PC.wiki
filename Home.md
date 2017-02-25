@@ -119,3 +119,25 @@ To play the this file, enter in the terminal:
 ```
 aplay test.wav
 ```
+
+###Installing the Voice Recognition Software
+
+Download the software from the repository [Raspberry PI AUI Suite](https://github.com/StevenHickson/PiAUISuite). Also you can type in terminal:
+```
+git clone https://github.com/StevenHickson/PiAUISuite
+```
+Before starting work with Raspberry PI AUI Suite we need to instal the dependencies, type in:
+```
+sudo apt-get install -y libboost-dev libboost-regex-dev youtube-dl axel curl xterm libcurl4-gnutls-dev mpg123 flac sox
+```
+After cloning repository type in to change the directory:
+```
+cd PiAUISuite/Install
+```
+Then type:
+```
+sudo ./InstallAUISuite.sh
+```
+During installation many confirmation questions will likely pop up. Read the questions clearly and press ```y/n``` to select the preferred option.
+
+Once the installation is complete, reboot the Pi. Open up the LX Terminal and type sudo voicecommand to check whether the application is working or not. After entering the command say ‘hello’ to your microphone. If its working fine, text ‘hello’ will be printed on the terminal
