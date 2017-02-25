@@ -169,3 +169,8 @@ Press the enter key to continue and the new configuration editor file will open 
 ![alt text][scripts]
 
 [scripts]: https://raw.githubusercontent.com/FabLab61/car_PC/master/img/screen-scripts.jpg "scripts"
+
+```LED ON``` will be the voice command, when we speech out the same on microphone the software will compare it with the words in the config file. If any word is matched, the corresponding action will processed. In our case, it will go to the pi directory and execute the python code **test12.py**.
+![alt text][voicecomand]
+
+[voicecomand]: https://raw.githubusercontent.com/FabLab61/car_PC/master/img/screen-voicecomand.jpg "voicecomand"
