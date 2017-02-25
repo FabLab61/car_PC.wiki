@@ -112,7 +112,9 @@ To test the mic, we need record a sound and then play it.  Enter the following 
 ```
 arecord -D plughw:1,0 test.wav
 ```
+![alt text][arecord]
 
+[arecord]: https://raw.githubusercontent.com/FabLab61/car_PC/master/img/screen-arecord.jpg "arecord"
 Do our test record and it will be saved as ```test.wav```
 
 To play the this file, enter in the terminal:
