@@ -88,3 +88,28 @@ $cat /proc/asound/modules
  0 snd_bcm2835
  1 snd_usb_audio
 ```
+
+###Volume settings
+
+In the terminal enter the command:
+
+```alsamixer```
+
+Following the command, a new window will open up:
+
+![alt text][alsamixer]
+[alsamixer]: https://github.com/FabLab61/car_PC/icon48.png "alsamixer settings"
+
+Access the UI and there in you can adjust the volume (use up/down arrow keys). Press ```F6``` to select the microphone from the list and after Press ```F4``` to capture device. Control the recording volume by pressing the up/down arrow keys.
+
+###Voice recording test
+
+To test the mic, we need record a sound and then play it.  Enter the following command in terminal:
+
+```arecord -D plughw:1,0 test.wav```
+
+Do our test record and it will be saved as ```test.wav```
+
+To play the this file, enter in the terminal:
+
+```aplay test.wav```
