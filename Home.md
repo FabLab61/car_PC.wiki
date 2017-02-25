@@ -154,6 +154,7 @@ After entering the command say ***hello*** to your microphone. If its working fi
 ###Editing the configuration file
 
 The voice command input is converted to text using **google voice API**. By configuring the application files accordingly, we can enable the Pi to act upon our voice command. In this example, we control an LED connected to Pi. It can be switched on or off as per the users voice command. For which we would need two programs, one to switch on and the other to switch off. Click here to get the details on how to blink an LED using python script. Save the programs as **test12.py** and **test13.py**.
+This files are presented in [repository](https://github.com/FabLab61/car_PC).
 
 When we say ```LED ON```, the **test12.py** program should run and the LED glows. And when we say ```LED OFF```, the **test13.py** should run to switch off the LED. To do this edit the configuration file as follows. Type in:
 
@@ -174,3 +175,45 @@ Press the enter key to continue and the new configuration editor file will open 
 ![alt text][voicecomand]
 
 [voicecomand]: https://raw.githubusercontent.com/FabLab61/car_PC/master/img/screen-voicecomand.jpg "voicecomand"
+
+###Communication between Raspberry Pi and Arduino
+
+Connect Arduino USB Plug to Raspberry PI with USB cable and check the connection between Arduino and Raspberry pi by type in Raspberry Pi terminal:
+```
+ls /dev/tty*
+```
+The result should be content ```/dev/ttyACM0```.
+
+###Arduino programming
+
+Upload **serial_test.ino** code to Arduino. This file is presented in [repository](https://github.com/FabLab61/car_PC).
+
+```
+int led = 13;
+void setup() {
+  {
+    pinMode(led, OUTPUT);
+
+    Serial.begin(9600);
+    Serial.flush();
+  }
+}
+
+void loop() {
+  {
+    String input = "";
+    while (Serial.available())
+    {
+      input += (char) Serial.read();
+      delay(5);
+    }
+    if (input == "on") {
+      Serial.println("on executed");
+      digitalWrite(led, HIGH);
+      } else if (input == "off"){
+              Serial.println("off executed");
+              digitalWrite(led, LOW);
+            }
+  }
+}
+```
