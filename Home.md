@@ -160,7 +160,7 @@ The voice command input is converted to text using **google voice API**. By conf
 When we say ```LED ON```, the **test12.py** program should run and the LED glows. And when we say ```LED OFF```, the **test13.py** should run to switch off the LED. To do this edit the configuration file as follows. Type in:
 ![alt text][scripts]
 
-[scripts]: https://raw.githubusercontent.com/FabLab61/car_PC/master/img/screen-config.jpg "scripts"
+[scripts]: https://raw.githubusercontent.com/FabLab61/car_PC/master/img/screen-scripts.jpg "scripts"
 ```
 sudo voicecommand -e 
 ```
