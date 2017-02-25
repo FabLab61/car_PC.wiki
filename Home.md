@@ -101,7 +101,7 @@ Following the command, a new window will open up:
 
 ![alt text][alsamixer]
 
-[alsamixer]: https://github.com/FabLab61/car_PC/tree/master/img/screen-alsamixer.jpg "alsamixer settings"
+[alsamixer]: https://raw.githubusercontent.com/FabLab61/car_PC/master/img/screen-alsamixer.jpg "alsamixer settings"
 
 Access the UI and there in you can adjust the volume (use up/down arrow keys). Press ```F6``` to select the microphone from the list and after Press ```F4``` to capture device. Control the recording volume by pressing the up/down arrow keys.
 
