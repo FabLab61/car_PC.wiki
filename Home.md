@@ -150,3 +150,19 @@ sudo voicecommand
 ```
 
 After entering the command say ***hello*** to your microphone. If its working fine, text ***hello*** will be printed on the terminal.
+
+###Editing the configuration file
+
+The voice command input is converted to text using **google voice API**. By configuring the application files accordingly, we can enable the Pi to act upon our voice command. In this example, we control an LED connected to Pi. It can be switched on or off as per the users voice command. For which we would need two programs, one to switch on and the other to switch off. Click here to get the details on how to blink an LED using python script. Save the programs as **test12.py** and **test13.py**.
+![alt text][configuration]
+
+[configuration]: https://raw.githubusercontent.com/FabLab61/car_PC/master/img/screen-configuration.jpg "configuration"
+When we say ```LED ON```, the **test12.py** program should run and the LED glows. And when we say ```LED OFF```, the **test13.py** should run to switch off the LED. To do this edit the configuration file as follows. Type in:
+![alt text][scripts]
+
+[scripts]: https://raw.githubusercontent.com/FabLab61/car_PC/master/img/screen-config.jpg "scripts"
+```
+sudo voicecommand -e 
+```
+
+A new screen will open as shown in figure:
