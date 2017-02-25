@@ -93,7 +93,9 @@ $cat /proc/asound/modules
 
 In the terminal enter the command:
 
-```alsamixer```
+```
+alsamixer
+```
 
 Following the command, a new window will open up:
 
@@ -106,10 +108,14 @@ Access the UI and there in you can adjust the volume (use up/down arrow keys). P
 
 To test the mic, we need record a sound and then play it.  Enter the following command in terminal:
 
-```arecord -D plughw:1,0 test.wav```
+```
+arecord -D plughw:1,0 test.wav
+```
 
 Do our test record and it will be saved as ```test.wav```
 
 To play the this file, enter in the terminal:
 
-```aplay test.wav```
+```
+aplay test.wav
+```
