@@ -1,7 +1,7 @@
-#The Voice Command Multimedia CARPUTER
+#Your personal AVTO-JARVIS 🚗
 
 ###We have: 
-- Raspberry Pi 3 model 2
+- Raspberry Pi 3 model 2 
 - Arduino Uno
 - Tauch screen
 - USB web-camera **Logitech HD WebCam C270** whith microphone 
