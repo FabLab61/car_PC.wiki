@@ -1,4 +1,4 @@
-#Your personal AVTO-JARVIS 🚗
+#Your personal CAR-JARVIS 🚗
 
 ###We have: 
 - Raspberry Pi 3 model 2 
