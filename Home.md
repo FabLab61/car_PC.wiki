@@ -217,3 +217,9 @@ void loop() {
   }
 }
 ```
+
+##Well done!
+
+After saying the voice command ```LED ON``` on microphone the software on Raspberry Pi will compare it with the words in the config file and run script. Script send comands to Arduino and led on!
+
+###This way you can send any commands by adding scripts оn Raspberry Pi!
