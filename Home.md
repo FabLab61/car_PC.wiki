@@ -1,6 +1,6 @@
-#Your personal CAR-JARVIS 🚗
+# Your personal CAR-JARVIS 🚗
 
-###We have: 
+### We have: 
 - Raspberry Pi 3 model 2 
 - Arduino Uno
 - Tauch screen
@@ -10,12 +10,12 @@
 
 The mobile computer can be installed and run in either automobile. It based on Raspberry Pi 3 model 2, and includes useful technologies like GSM, Internet connection and voice command block. Although the board has wi -fi, Bluetooth, HDMI screen connection. The contents of this carputer  may vary by differ software.
 
-##Working stages
+## Working stages
 
 ###Setting of operation system to Raspberry Pi
 We used image [RASPBIAN JESSIE WITH PIXEL](https://www.raspberrypi.org/downloads/raspbian/).
 
-###Plugging Raspberry Pi to Wi-fi access point
+### Plugging Raspberry Pi to Wi-fi access point
 
 ```sudo nano /etc/wpa_supplicant/wpa_supplicant.conf```
 
@@ -50,7 +50,7 @@ $ ifconfig  wlan0
           RX bytes:1866 (1.8 KiB)  TX bytes:1004 (1004.0 B)
 ```
 
-###Updating Raspberry Pi
+### Updating Raspberry Pi
 In the beginning you must ensure you use the latest program versions. This problem is solving in two steps. First you need to update available programs list, stored locally on Raspberry Pi. This step you should make before any updates. Input the command:
 
 ```sudo apt-get update```
@@ -61,7 +61,7 @@ Then for packages upgrading input:
 
 and press `Y` for the question  `Do you want to continue [Y/n]?`
 
-###The microphone checking
+### The microphone checking
 
 Connect web-camera to Raspberry Pi. Check up the presence of the camera in the list of usb devices:
 
@@ -89,7 +89,7 @@ $cat /proc/asound/modules
  1 snd_usb_audio
 ```
 
-###Volume settings
+### Volume settings
 
 In the terminal enter the command:
 
@@ -105,7 +105,7 @@ Following the command, a new window will open up:
 
 Access the UI and there in you can adjust the volume (use up/down arrow keys). Press ```F6``` to select the microphone from the list and after Press ```F4``` to capture device. Control the recording volume by pressing the up/down arrow keys.
 
-###Voice recording test
+### Voice recording test
 
 To test the mic, we need record a sound and then play it.  Enter the following command in terminal:
 
@@ -123,7 +123,7 @@ To play the this file, enter in the terminal:
 aplay test.wav
 ```
 
-###Installing the Voice Recognition Software
+### Installing the Voice Recognition Software
 
 Download the software from the repository [Raspberry PI AUI Suite](https://github.com/StevenHickson/PiAUISuite). Also you can type in terminal:
 ```
@@ -151,7 +151,7 @@ sudo voicecommand
 
 After entering the command say ***hello*** to your microphone. If its working fine, text ***hello*** will be printed on the terminal.
 
-###Editing the configuration file
+### Editing the configuration file
 
 The voice command input is converted to text using **google voice API**. By configuring the application files accordingly, we can enable the Pi to act upon our voice command. In this example, we control an LED connected to Pi. It can be switched on or off as per the users voice command. For which we would need two programs, one to switch on and the other to switch off. Click here to get the details on how to blink an LED using python script. Save the programs as **test12.py** and **test13.py**.
 This files are presented in [repository](https://github.com/FabLab61/car_PC).
